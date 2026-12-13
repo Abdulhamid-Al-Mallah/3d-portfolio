@@ -14,11 +14,12 @@ I design plastic products and the **injection molds** that produce them, from th
 
 - **Product design:** 3D modeling of plastic parts, ready for molding
 - **Mold design:** cavity and core split, side cores (sliders) for undercuts, mold plates
+- **3D printing:** printing prototypes on my own 3D printer, prepared in UltiMaker Cura
 - **Visualisation:** renders and opening animations to explain how a mold works
 
 ## Tools
 
-Autodesk PowerShape · Blender
+Autodesk PowerShape · Geomagic · UltiMaker Cura · Blender
 
 ---
 
